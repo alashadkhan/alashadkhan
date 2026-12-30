@@ -76,14 +76,20 @@
 <h2 align="center"><code>~/github</code></h2>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alashadkhan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7&rank_icon=github&custom_title=GitHub%20Stats" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alashadkhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&langs_count=6" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alashadkhan&theme=github_dark&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7&border_color=30363d" alt="GitHub profile summary" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=alashadkhan&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=C0CAF5&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=565F89" alt="GitHub streak stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alashadkhan&theme=github_dark&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7&border_color=30363d" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alashadkhan&theme=github_dark&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7&border_color=30363d" alt="Top languages by repository" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alashadkhan&bg_color=0D1117&color=7AA2F7&line=7AA2F7&point=FFFFFF&area=true&hide_border=true&title_color=7AA2F7" alt="Contribution activity graph" />
 </div>
 
 <br/>
