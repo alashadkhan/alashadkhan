@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="vtitle vdesc">
+  <title id="vtitle">Veritas — Evidence-backed fact-checking</title>
+  <desc id="vdesc">Featured project card showing the four-agent pipeline: Planner, Retriever, Verifier and Synthesizer.</desc>
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="0.55" stop-color="#0A1226"/>
+      <stop offset="1" stop-color="#0E1730"/>
+    </linearGradient>
+    <linearGradient id="vtitleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="vstroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="vboxStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="vbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.4" stop-color="#60A5FA"/>
+      <stop offset="0.7" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <pattern id="vgrid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M 42 0 L 0 0 0 42" stroke="#94A3B8" stroke-width="1" opacity="0.5"/>
+    </pattern>
+    <filter id="vblurCyan" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="vblurViolet" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="75"/>
+    </filter>
+    <clipPath id="vframe">
+      <rect width="1280" height="360" rx="28"/>
+    </clipPath>
+    <marker id="varrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#vframe)">
+    <rect width="1280" height="360" fill="url(#vbg)"/>
+    <rect width="1280" height="360" fill="url(#vgrid)" opacity="0.05"/>
+    <circle cx="1160" cy="20" r="190" fill="#22D3EE" opacity="0.16" filter="url(#vblurCyan)"/>
+    <circle cx="120" cy="330" r="210" fill="#8B5CF6" opacity="0.18" filter="url(#vblurViolet)"/>
+
+    <!-- top row -->
+    <rect x="62" y="42" width="196" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.04" stroke="url(#vstroke)" stroke-width="1.2"/>
+    <circle cx="82" cy="58" r="4" fill="#34D399"/>
+    <text x="96" y="63" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8" fill="#A5F3FC">FEATURED PROJECT</text>
+
+    <rect x="948" y="42" width="270" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.04" stroke="url(#vstroke)" stroke-width="1.2"/>
+    <text x="1083" y="63" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" fill="#C4B5FD">PromptWars × Agent X 2.0 · PS03</text>
+
+    <!-- title & tagline -->
+    <text x="62" y="132" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#vtitleGrad)">Veritas</text>
+    <text x="64" y="170" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" fill="#94A3B8">Evidence-backed fact-checking, powered by four specialized AI agents.</text>
+
+    <!-- pipeline -->
+    <g>
+      <!-- box 1 -->
+      <rect x="62" y="214" width="250" height="98" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="url(#vboxStroke)" stroke-width="1.2"/>
+      <rect x="62" y="214" width="250" height="4" rx="2" fill="url(#vbar)" opacity="0.9"/>
+      <text x="84" y="246" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#22D3EE">01</text>
+      <text x="112" y="247" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Planner</text>
+      <text x="84" y="278" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Splits claims into questions</text>
+
+      <!-- box 2 -->
+      <rect x="364" y="214" width="250" height="98" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="url(#vboxStroke)" stroke-width="1.2"/>
+      <rect x="364" y="214" width="250" height="4" rx="2" fill="url(#vbar)" opacity="0.9"/>
+      <text x="386" y="246" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#60A5FA">02</text>
+      <text x="414" y="247" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Retriever</text>
+      <text x="386" y="278" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Finds allowlisted sources</text>
+
+      <!-- box 3 -->
+      <rect x="666" y="214" width="250" height="98" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="url(#vboxStroke)" stroke-width="1.2"/>
+      <rect x="666" y="214" width="250" height="4" rx="2" fill="url(#vbar)" opacity="0.9"/>
+      <text x="688" y="246" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#A78BFA">03</text>
+      <text x="716" y="247" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Verifier</text>
+      <text x="688" y="278" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Checks every assertion</text>
+
+      <!-- box 4 -->
+      <rect x="968" y="214" width="250" height="98" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="url(#vboxStroke)" stroke-width="1.2"/>
+      <rect x="968" y="214" width="250" height="4" rx="2" fill="url(#vbar)" opacity="0.9"/>
+      <text x="990" y="246" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#F472B6">04</text>
+      <text x="1018" y="247" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Synthesizer</text>
+      <text x="990" y="278" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Computes verdict + citations</text>
+
+      <!-- arrows -->
+      <path d="M322 263 H352" stroke="#64748B" stroke-width="2" stroke-linecap="round" marker-end="url(#varrow)"/>
+      <path d="M624 263 H654" stroke="#64748B" stroke-width="2" stroke-linecap="round" marker-end="url(#varrow)"/>
+      <path d="M926 263 H956" stroke="#64748B" stroke-width="2" stroke-linecap="round" marker-end="url(#varrow)"/>
+    </g>
+
+    <path d="M0 359 H1280" stroke="url(#vbar)" stroke-width="2" opacity="0.7"/>
+  </g>
+</svg>
